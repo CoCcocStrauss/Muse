@@ -1,18 +1,22 @@
-# MUSE · 个人虚拟展厅
+# MUSE
 
-一张照片挂在门的正对面，观众还没进屋就能看见它。把它挪到转角后，观众得先走进房间，才会发现它。
+*A virtual gallery for personal stories*
 
-MUSE 是一个浏览器里的 3D 策展原型。创作者用照片和文字布置展厅，通过房间之间的连接、作品的位置和灯光，决定故事如何展开。观众可以自己选择参观路线。
+Hang a photograph across from a doorway and visitors see it before they enter the room. Move it around the corner and the same image becomes a discovery.
 
-## 从平面图走进展厅
+MUSE is a browser prototype for building 3D exhibitions from personal photos and notes. Creators arrange the rooms, place the work, and adjust the lighting. Visitors choose their own route through the story.
 
-| 视角 | 可以做什么 |
+## From floor plan to eye level
+
+| View | What to try |
 | --- | --- |
-| 平面图 | 安排房间的位置与连接方式，规划观众从哪里进入、在哪处分岔。 |
-| 观众视角 | 走到门口或转角，检查视线里有哪些照片，再回去调整挂放位置与灯光。 |
+| Floor plan | Connect two rooms, decide where visitors enter, and give them a choice of paths. |
+| Eye level | Stand in the doorway to check what comes into view. Move a photograph or change the lighting, then walk the route again. |
 
-## 想继续探索的问题
+## An open question
 
-如果两位观众从同一个入口出发，他们会先看到同一张照片吗？下一步想把观众实际走过的路线和创作者预想的路线放在一起比较。
+If two visitors enter through the same door, will they notice the same photograph first? I want to compare the routes people actually take with the one the creator imagined.
 
-**项目状态**　浏览器原型，暂未开放在线体验。本仓库目前仅提供项目介绍。
+## Availability
+
+MUSE is a working browser prototype. This repository documents the project. A public demo is not yet available.
